@@ -1,4 +1,17 @@
-Appolo Server: http://localhost:8000/graphql
+```
+cd graph-ql
+node server
+
+Appolo graph-ql Server: http://localhost:8000/graphql
+
+```
+
+```
+cd client
+cd my-app
+yarn or yarn install
+yarn dev
+```
 
 ```
 query ExampleQuery($id: ID!) {
@@ -16,7 +29,6 @@ query ExampleQuery($id: ID!) {
 ```
 
 ```
-
 query ExampleQuery {
   getTodos{
     id
@@ -27,21 +39,5 @@ query ExampleQuery {
   }
 
 }
-
-```
-
-```
-
-```
-
-```
-
-```
-
-```
-
-```
-
-```
 
 ```
